@@ -1,0 +1,24 @@
+appId: dev.ashleyxu.music-app
+productName: music-app
+directories:
+  output: dist
+  buildResources: build
+files:
+  - out/**/*
+  - package.json
+asarUnpack:
+  - '**/*.node'
+mac:
+  category: public.app-category.music
+  target:
+    - target: dmg
+    - target: zip
+win:
+  target:
+    - target: nsis
+linux:
+  category: Audio
+  target:
+    - target: AppImage
+    - target: deb
+npmRebuild: true
